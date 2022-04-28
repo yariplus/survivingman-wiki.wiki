@@ -1,5 +1,5 @@
 # Surviving Man Wiki Hub
 
-`Characters`<br>
-`Locations` <br>
-`Abilities` <br>
+[Characters](characters)<br>
+[Locations](locations)<br>
+[Abilities](Abilities)<br>
