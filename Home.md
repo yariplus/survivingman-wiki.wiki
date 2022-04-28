@@ -1,5 +1,5 @@
-Surviving Man Wiki Hub
+# Surviving Man Wiki Hub
 
-`Characters`
-`Locations`
-`Abilities`
+`Characters`<br>
+`Locations` <br>
+`Abilities` <br>
